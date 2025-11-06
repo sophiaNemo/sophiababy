@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Moving Photocards Viewer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <video id="bgVideo" autoplay muted loop playsinline>
+      <source src="images/bgbaby.mp4" type="video/mp4">
+    </video>
+    <div id="popup-text" class="popup-text">✨ Viewing Photocard! ✨</div>
+    <div class="container">
+      <div id="gameArea"><!-- Photocards will be added here dynamically --></div>
+
+      <div id="modal" class="modal">
+        <div class="modal-content">
+          <span class="close-button">&times;</span>
+          <img id="modalImage" src="" alt="Enlarged photocard">
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</html>
